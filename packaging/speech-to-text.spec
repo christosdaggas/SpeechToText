@@ -3,7 +3,7 @@
 %global appid com.chrisdaggas.speech-to-text
 
 Name:           speech-to-text
-Version:        1.1.0
+Version:        1.1.1
 Epoch:          1
 Release:        1%{?dist}
 Summary:        Local speech-to-text transcription using Whisper (GTK4/libadwaita)
@@ -102,6 +102,9 @@ appstreamcli validate --no-net \
 %{_datadir}/speech-to-text/ggml-silero-v5.1.2.bin
 
 %changelog
+* Tue Dec 29 2026 Christos A. Daggas <info@chrisdaggas.com> - 1:1.1.1-1
+- Storage locations follow the XDG standard; public application metadata updated
+
 * Sun Nov 29 2026 Christos A. Daggas <info@chrisdaggas.com> - 1:1.1.0-1
 - Background dictation, automatic paste and live shortcut registration
 

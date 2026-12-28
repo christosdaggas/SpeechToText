@@ -63,6 +63,9 @@
     <keyword>offline</keyword>
   </keywords>
   <releases>
+    <release version="1.1.1" date="2026-12-29">
+      <description><p>Storage locations follow the XDG standard, and the public application metadata was updated.</p></description>
+    </release>
     <release version="1.1.0" date="2026-11-29">
       <description><p>Dictate without opening the mini panel, automatically select a paste shortcut for supported terminals, and recover your last dictation from the application menu. Global dictation can now be enabled without restarting.</p></description>
     </release>

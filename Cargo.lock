@@ -2667,7 +2667,7 @@ dependencies = [
 
 [[package]]
 name = "speech-to-text"
-version = "1.1.0"
+version = "1.1.1"
 dependencies = [
  "ashpd",
  "async-channel",

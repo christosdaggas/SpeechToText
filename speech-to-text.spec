@@ -1,5 +1,5 @@
 Name:           speech-to-text
-Version:        1.1.0
+Version:        1.1.1
 Epoch:          1
 Release:        1%{?dist}
 Summary:        Native Linux desktop application for offline speech-to-text transcription using Whisper
@@ -91,6 +91,9 @@ done
 %{_datadir}/locale/*/LC_MESSAGES/speech-to-text.mo
 
 %changelog
+* Tue Dec 29 2026 Christos A. Daggas <info@chrisdaggas.com> - 1:1.1.1-1
+- Storage locations follow the XDG standard; public application metadata updated
+
 * Sun Nov 29 2026 Christos A. Daggas <info@chrisdaggas.com> - 1:1.1.0-1
 - Background dictation, automatic paste and live shortcut registration
 

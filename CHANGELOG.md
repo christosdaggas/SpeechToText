@@ -5,6 +5,10 @@ All notable changes to this project are documented here. This project adheres to
 
 ## [Unreleased]
 
+## [1.1.1] — 2026-12-29
+
+- Storage locations follow the XDG standard, and the public application metadata was updated.
+
 ## [1.1.0] — 2026-11-29
 
 - Dictate without showing the mini panel; optional recording sounds and a red tray icon indicate microphone activity.
